@@ -1,0 +1,17 @@
+{
+  "name": "Plotline — E-Commerce Content Studio",
+  "short_name": "Plotline",
+  "description": "Done-for-you faceless Reels, TikToks, and conversion carousels for Shopify and Instagram-first DTC e-commerce brands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#17191D",
+  "theme_color": "#17191D",
+  "icons": [
+    {
+      "src": "/brand/plotline-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

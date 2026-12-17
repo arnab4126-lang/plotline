@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="1440" height="960" fill="none">
+  <defs>
+    <style>
+      @import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;f[]=general-sans@400,500,600&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;display=swap');
+
+      .font-display {
+        font-family: 'Cabinet Grotesk', 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      }
+      .font-body {
+        font-family: 'General Sans', 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      }
+      .font-mono {
+        font-family: 'DM Mono', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+      }
+      .label-caps {
+        font-family: 'DM Mono', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        fill: #17191D;
+      }
+      .swatch-hex {
+        font-family: 'DM Mono', 'JetBrains Mono', 'Consolas', ui-monospace, monospace;
+        font-size: 13.5px;
+        font-weight: 400;
+        fill: #17191D;
+        text-anchor: middle;
+      }
+      .swatch-name {
+        font-family: 'General Sans', 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+        font-size: 13px;
+        font-weight: 400;
+        fill: #747A82;
+        text-anchor: middle;
+      }
+      .type-title {
+        font-size: 19px;
+        font-weight: 600;
+        fill: #17191D;
+      }
+      .type-role {
+        font-family: 'General Sans', 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+        font-size: 13.5px;
+        font-weight: 400;
+        fill: #747A82;
+      }
+      .hairline {
+        stroke: #D5D0C5;
+        stroke-width: 1;
+      }
+    </style>
+
+    <!-- Reusable traced Plotline logo geometry -->
+    <g id="plotline-mark-geom">
+      <path d="M95.14 81.4V104.49C95.14 110.53 90.54 111.89 85.49 111.89C81.51 111.89 76.77 110.19 76.77 105.38V64.43C76.77 59.64 81.46 55.83 86.03 55.83C91.88 55.83 93.92 58.7 98.3 61.71C102.47 64.56 109.21 67.09 114.25 67.09C124.36 67.09 133.17 61.68 136.81 52.06C140.73 41.67 136.03 31.26 127.15 25.41C121.39 21.62 112.09 20.98 105.56 23.12C101.62 24.41 97.1 27.31 93.88 29.92C89.87 33.16 87.15 36.79 83.73 40.51C78.77 45.9 73.68 51.23 68.77 56.67C60.71 65.59 50.06 77.24 39.14 82.41C37.96 82.97 33.95 84.52 33.32 85.39C32.94 85.9 32.89 87.07 32.66 87.72C32.16 89.16 31.23 90.78 30.28 91.96C25.73 97.64 17.1 98.75 11 95.07C4.71 91.27 2.65 83.78 5.29 77.1C7.33 71.93 13.35 68.17 18.81 68.17C23.47 68.17 26.92 70.4 30.28 73.35C32.93 72.93 35.18 71.36 37.35 69.84C42.72 66.09 47.95 58.67 52.03 53.49C58.44 45.36 65.13 36.91 72.07 29.25C73.87 27.25 75.46 25.11 77.35 23.18C88.74 11.58 101.3 4.72 117.92 5.83C132.11 6.78 145.51 15.6 151.21 28.82C156.75 41.67 155.19 53.66 148.09 65.41C139.57 79.54 121.76 85.98 105.85 82.73C104.67 82.48 95.69 79.52 95.59 79.58C95 79.9 95.14 80.82 95.14 81.4Z"/>
+    </g>
+    <g id="plotline-wordmark-geom">
+      <path fill-rule="evenodd" d="M205.63 75.71V103.91H194.15V27.03H205.61V33.51C205.91 36.04 206.79 34.35 207.99 33.1C216.89 23.81 231.54 23.91 242.26 29.68C253.95 35.98 258.23 51.26 254.61 63.49C251 75.73 239.57 83.5 226.97 83.5C223.2 83.5 217.75 82.56 214.43 80.8C213.51 80.3 212.06 79.35 211.21 78.72C210.64 78.29 206.49 74.15 206.44 74.15C205.53 74.18 205.83 75.17 205.63 75.71Z M205.55 54.48C205.55 66.06 213.56 74.33 225.2 74.33C236.58 74.33 243.93 65.26 243.93 54.35C243.93 43.04 236.06 34.21 224.45 34.21C212.87 34.21 205.55 43.38 205.55 54.48Z"/>
+      <path d="M261.38 5.3H272.85V82.07H261.38Z"/>
+      <path fill-rule="evenodd" d="M309.65 25.73C326.89 25.73 341.14 36.06 341.14 54.3C341.14 72.7 326.74 83.41 309.29 83.41C292.88 83.41 278.91 71.26 278.91 54.45C278.91 37 292.87 25.73 309.65 25.73Z M290.78 54.41C290.78 64.8 298.44 74.42 309.31 74.42C320.85 74.42 329.51 66.33 329.51 54.57C329.51 43.15 321.4 34.17 309.79 34.17C298.42 34.17 290.78 43.48 290.78 54.41Z"/>
+      <path d="M348.69 14.37H359.85V26.87H379.41V35H359.85V63.81C359.85 64.67 360.26 65.72 360.55 66.52C362.56 72.02 367.09 73.93 372.68 73.93C373.49 73.93 378.75 73.36 378.85 73.42C379.46 73.85 379.34 74.72 379.34 75.33V80.23C378.93 83.21 372.18 82.8 369.53 82.8C360.39 82.8 352.28 78.78 349.67 69.61C349.32 68.38 348.67 66.85 348.67 65.54V35.01H340.12V26.99H348.69Z"/>
+      <path d="M385.61 5.33H396.86V82.09H385.61Z"/>
+      <path d="M410.8 4.01C414.7 4.01 417.87 7.18 417.87 11.09C417.87 15 414.7 18.17 410.8 18.17C406.89 18.17 403.72 15 403.72 11.09C403.72 7.18 406.89 4.01 410.8 4.01Z"/>
+      <path d="M404.92 26.98H416.42V82.07H404.92Z"/>
+      <path d="M476.45 48.31V82.08H465.12V48.96C465.12 40.52 459.47 34.15 450.87 34.15C443.35 34.15 437.32 38.36 435.63 45.82C435.4 46.81 434.97 48.27 434.97 49.26V82.09H423.69V27.02H434.75V32.77C435.09 35.45 435.36 34.26 436.63 32.74C443.25 24.83 456.79 23.72 465.53 28.51C472.73 32.46 476.45 40.23 476.45 48.31Z"/>
+      <path fill-rule="evenodd" d="M538.83 51.48V56.39H494.26C492.74 56.47 492.73 56.84 492.58 58.34C492.46 59.57 493.17 61.27 493.52 62.4C495.86 70.11 502.69 74.63 510.65 74.63C520.98 74.63 523.36 68.7 528.33 62.97H536.38C538.8 62.99 537.85 64.05 537.24 65.79C532.72 78.59 520.65 83.98 507.74 83.19C492.89 82.27 482.26 71.59 481.01 56.84C480.1 46.05 484.96 34.68 494.78 29.43C506.04 23.4 521.88 24.53 531.05 33.97C535.06 38.11 538.83 45.62 538.83 51.48Z M494.37 48.87H525.51C526.93 48.82 526.83 48.79 526.83 47.17C526.83 45.64 525.84 43.6 525.14 42.27C522.17 36.59 516.52 33.71 510.22 33.71C502.29 33.71 496.34 37.51 493.65 45.02C493.43 45.64 492.51 47.78 492.87 48.37C493.3 49.08 493.82 48.81 494.37 48.87Z"/>
+    </g>
+  </defs>
+
+  <!-- Paper Canvas -->
+  <rect width="1440" height="960" fill="#F5F2EB"/>
+
+  <!-- Top Header Bar -->
+  <g id="header">
+    <text x="56" y="56" class="label-caps">BRAND IDENTITY</text>
+    <line x1="224" y1="51.5" x2="1276" y2="51.5" class="hairline"/>
+    <text x="1384" y="56" class="label-caps" text-anchor="end">PLOTLINE</text>
+  </g>
+
+  <!-- Hero Logo Showcase -->
+  <g id="hero-showcase">
+    <!-- Primary Full-Color Lockup -->
+    <g id="primary-logo" transform="translate(126.00, 138.00) scale(1.48)">
+      <use href="#plotline-mark-geom" fill="#F06445"/>
+      <use href="#plotline-wordmark-geom" fill="#17191D"/>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="1004" y1="98" x2="1004" y2="348" class="hairline"/>
+
+    <!-- Standalone Brand Mark -->
+    <g id="standalone-mark" transform="translate(1076.70, 140.40) scale(1.48)">
+      <path fill="#F06445" d="M95.14 79.79V102.88C95.14 108.92 90.54 110.28 85.49 110.28C81.51 110.28 76.77 108.58 76.77 103.77V62.82C76.77 58.03 81.46 54.22 86.03 54.22C91.88 54.22 93.92 57.09 98.3 60.1C102.47 62.95 109.21 65.48 114.25 65.48C124.36 65.48 133.17 60.07 136.81 50.45C140.73 40.06 136.03 29.65 127.15 23.8C121.39 20.01 112.09 19.37 105.56 21.51C101.62 22.8 97.1 25.7 93.88 28.31C89.87 31.55 87.15 35.18 83.73 38.9C78.77 44.29 73.68 49.62 68.77 55.06C60.71 63.98 50.06 75.63 39.14 80.8C37.96 81.36 33.95 82.91 33.32 83.78C32.94 84.29 32.89 85.46 32.66 86.11C32.16 87.55 31.23 89.17 30.28 90.35C25.73 96.03 17.1 97.14 11 93.46C4.71 89.66 2.65 82.17 5.29 75.49C7.33 70.32 13.35 66.56 18.81 66.56C23.47 66.56 26.92 68.79 30.28 71.74C32.93 71.32 35.18 69.75 37.35 68.23C42.72 64.48 47.95 57.06 52.03 51.88C58.44 43.75 65.13 35.3 72.07 27.64C73.87 25.64 75.46 23.5 77.35 21.57C88.74 9.97 101.3 3.11 117.92 4.22C132.11 5.17 145.51 13.99 151.21 27.21C156.75 40.06 155.19 52.05 148.09 63.8C139.57 77.93 121.76 84.37 105.85 81.12C104.67 80.87 95.69 77.91 95.59 77.97C95 78.29 95.14 79.21 95.14 79.79Z"/>
+    </g>
+  </g>
+
+  <!-- Middle Section: Dark Mode Lockup & Color Palette -->
+  <g id="middle-band">
+    <!-- Left: Dark Mode Card -->
+    <g id="dark-logo-card">
+      <rect x="56" y="394" width="604" height="218" rx="16" fill="#17191D"/>
+      <g id="reversed-logo" transform="translate(127.30, 455.50) scale(0.85)">
+        <use href="#plotline-mark-geom" fill="#F5F2EB"/>
+        <use href="#plotline-wordmark-geom" fill="#F5F2EB"/>
+      </g>
+    </g>
+
+    <!-- Vertical Divider between Dark Card and Palette -->
+    <line x1="696" y1="394" x2="696" y2="612" class="hairline"/>
+
+    <!-- Right: Color Palette -->
+    <g id="color-palette">
+      <line x1="732" y1="394" x2="1384" y2="394" class="hairline"/>
+      <text x="732" y="432" class="label-caps">COLOR PALETTE</text>
+
+      <!-- Swatch 1: Ink (flush left at x=732) -->
+      <g transform="translate(776, 506)">
+        <circle r="44" fill="#17191D"/>
+        <text y="72" class="swatch-hex">#17191D</text>
+        <text y="94" class="swatch-name">Ink</text>
+      </g>
+
+      <!-- Swatch 2: Accent -->
+      <g transform="translate(917, 506)">
+        <circle r="44" fill="#F06445"/>
+        <text y="72" class="swatch-hex">#F06445</text>
+        <text y="94" class="swatch-name">Accent</text>
+      </g>
+
+      <!-- Swatch 3: Slate -->
+      <g transform="translate(1058, 506)">
+        <circle r="44" fill="#747A82"/>
+        <text y="72" class="swatch-hex">#747A82</text>
+        <text y="94" class="swatch-name">Slate</text>
+      </g>
+
+      <!-- Swatch 4: Paper -->
+      <g transform="translate(1199, 506)">
+        <circle r="44" fill="#F5F2EB" stroke="#CBC6BB" stroke-width="1.25"/>
+        <text y="72" class="swatch-hex">#F5F2EB</text>
+        <text y="94" class="swatch-name">Paper</text>
+      </g>
+
+      <!-- Swatch 5: White (flush right at x=1384) -->
+      <g transform="translate(1340, 506)">
+        <circle r="44" fill="#FFFFFF" stroke="#CBC6BB" stroke-width="1.25"/>
+        <text y="72" class="swatch-hex">#FFFFFF</text>
+        <text y="94" class="swatch-name">White</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Full-Width Section Divider -->
+  <line x1="56" y1="656" x2="1384" y2="656" class="hairline"/>
+
+  <!-- Bottom Section: Typography & Brand Voice -->
+  <g id="bottom-band">
+    <!-- Left: Typography -->
+    <g id="typography">
+      <text x="56" y="704" class="label-caps">TYPOGRAPHY</text>
+
+      <!-- Specimen 1: Cabinet Grotesk -->
+      <g id="type-display">
+        <text x="56" y="816" class="font-display" font-size="90" font-weight="800" letter-spacing="-0.03em" fill="#17191D">Aa</text>
+        <text x="56" y="862" class="font-display type-title">Cabinet Grotesk</text>
+        <text x="56" y="888" class="type-role">Headlines / Display</text>
+      </g>
+
+      <line x1="302" y1="736" x2="302" y2="896" class="hairline"/>
+
+      <!-- Specimen 2: General Sans -->
+      <g id="type-body">
+        <text x="338" y="816" class="font-body" font-size="86" font-weight="500" letter-spacing="-0.02em" fill="#17191D">Aa</text>
+        <text x="338" y="862" class="font-body type-title" font-weight="500">General Sans</text>
+        <text x="338" y="888" class="type-role">Body Text</text>
+      </g>
+
+      <line x1="556" y1="736" x2="556" y2="896" class="hairline"/>
+
+      <!-- Specimen 3: DM Mono -->
+      <g id="type-mono">
+        <text x="592" y="816" class="font-mono" font-size="82" font-weight="400" letter-spacing="-0.03em" fill="#17191D">Aa</text>
+        <text x="592" y="862" class="font-mono type-title" font-size="18" font-weight="500">DM Mono</text>
+        <text x="592" y="888" class="type-role">Technical / Labels</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider between Typography and Brand Voice -->
+    <line x1="824" y1="696" x2="824" y2="896" class="hairline"/>
+
+    <!-- Right: Brand Voice -->
+    <g id="brand-voice">
+      <text x="864" y="704" class="label-caps">BRAND VOICE</text>
+      <text x="864" y="774" class="font-display" font-size="36" font-weight="700" letter-spacing="-0.02em" fill="#17191D">Strategic. Creative. Reliable.</text>
+      <text x="864" y="824" class="font-body" font-size="20.5" font-weight="400" fill="#2A2D34">
+        <tspan x="864" dy="0">We turn ideas into impactful content and</tspan>
+        <tspan x="864" dy="32">smart systems &#x2014; helping brands grow with</tspan>
+        <tspan x="864" dy="32">purpose, creativity and clarity.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
